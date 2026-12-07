@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+out/
+artifacts/
+data/
+models/
+*.log
+*.jsonl
+*.safetensors
+*.pt
+*.ckpt
